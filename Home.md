@@ -11,11 +11,11 @@ Navigate the the directry via the command line
 
 `C:/> cd <path>`
 
-Run the `FactorialCalculator.exe` along with standard input arguments
+Run the `FactorialCalculator.exe` along with arguments
 
 `C:/> FactorialCalculator.exe 1 5 10`
 
-The result will be printed in standard outout
+The result will be printed in standard outoup
 
 ### Method 2
 
