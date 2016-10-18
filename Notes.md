@@ -38,6 +38,22 @@ Some rules:
 
 Here again I have created a custom exception `FactorialException`, which the calling application will have to handle.
 
+## Unit Tests
+
+I have created and run some unit tests on the methods mentioned above as they are the most important.
+
+Cases:
+
+1. Calculate the factorial with valid input
+
+2. Try and catch the FactorialException with a negative number
+
+3. Validate a number successfully
+
+4. Try and catch the InvalidInputException by providing invalid input
+
+5. Calculate the factorial of zero 
+
  
 
 
