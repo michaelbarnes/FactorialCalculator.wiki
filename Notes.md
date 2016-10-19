@@ -40,7 +40,7 @@ Here again I have created a custom exception `FactorialException`, which the cal
 
 ## Unit Tests
 
-I have created and run some unit tests on the methods mentioned above as they are the most important.
+I have created and run some [unit tests](https://github.com/michaelbarnes/FactorialCalculator/blob/master/src/FactorialCalculator.UnitTests/FactorialTest.cs) on the methods mentioned above as they are the most important.
 
 Cases:
 
