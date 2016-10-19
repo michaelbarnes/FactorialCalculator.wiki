@@ -15,7 +15,7 @@ Run the `FactorialCalculator.exe` along with arguments
 
 `C:/> FactorialCalculator.exe 1 5 10`
 
-The result will be printed in standard outoup
+The result will be printed in standard output
 
 ### Method 2
 
