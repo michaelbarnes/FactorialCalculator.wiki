@@ -19,14 +19,14 @@ Next we will cover the [Factorial](https://github.com/michaelbarnes/FactorialCal
 
 Here you find two methods
 
-1.) ValidateInput
+## ValidateInput
 
 This method is used to check if the input specified(regardless of source) is a valid number which we can used to calculate the factorial. I used the try parse method to achieve this. If the try parse fails I throw a custom exception called InvalidInputException. This method is responsible for validation and can throw this error, so the calling methods will have to handle this in the event that the input is invalid. 
 
 You will notice I used the `BigInteger` type, which can be found in the `System.Numerics` namespace.
 The reasoning for this is that `BigInteger` can handle arbitrary large numbers and we know the result from calculating the factorial may give such a large result. 
 
-2.) Calculate
+## Calculate
 
 This method handles the calculation. Note this is a recursive method because the problem we are trying to solve lends itself to the divide and conquer principle. We divide the original problem into smaller, more easily solvable instances of itself, solving (the smaller instance) and reassemble them into the final solution.
 
