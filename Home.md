@@ -1,7 +1,7 @@
 # Welcome to the FactorialCalculator wiki!
 
 ## Usage
-1. Download and unzip file in the [release](https://github.com/michaelbarnes/FactorialCalculator/releases) section
+1. Download and unzip file (FactorialCalculator-v1.0.0.zip) in the [release](https://github.com/michaelbarnes/FactorialCalculator/releases) section
 3. Some Windows machines will see the app as untrustworth, you may proceed, this is not malicious software, it is for demonstrative purposes only
 2. There are two ways in which to test the app, select the method below
 
