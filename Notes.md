@@ -21,7 +21,7 @@ Here you find two methods
 
 ## ValidateInput
 
-This method is used to check if the input specified(regardless of source) is a valid number which we can used to calculate the factorial, before the calculation is executed. I used the try parse method to achieve this. If the try parse fails I throw a custom exception called InvalidInputException. This method is responsible for validation and can throw this error, so the calling methods will have to handle this in the event that the input is invalid. 
+This method is used to check if the input specified(regardless of source) is a valid number which we can used to calculate the factorial, before the calculation is executed because we dont want to pass invalid input in to the Calculate method. I used the try parse method to achieve this. If the try parse fails I throw a custom exception called InvalidInputException. This method is responsible for validation and can throw this error, so the calling methods will have to handle this in the event that the input is invalid. 
 
 You will notice I used the `BigInteger` type, which can be found in the `System.Numerics` namespace.
 The reasoning for this is that `BigInteger` can handle arbitrary large numbers and we know the result from calculating the factorial may give such a large result. 
